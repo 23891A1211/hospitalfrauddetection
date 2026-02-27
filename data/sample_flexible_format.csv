@@ -1,0 +1,6 @@
+id,patient,hospital,diagnosis,procedure,amount,admit_date,discharge
+TEST001,Patient_A,Hospital_X,D001,P001,25000,2025-02-01,2025-02-05
+TEST002,Patient_B,Hospital_Y,D002,P002,45000,2025-02-03,2025-02-08
+TEST003,Patient_C,Hospital_X,D003,P003,150000,2025-02-05,2025-02-15
+TEST004,Patient_D,Hospital_Z,D001,P001,28000,2025-02-07,2025-02-10
+TEST005,Patient_E,Hospital_Y,D004,P004,95000,2025-02-10,2025-02-20
